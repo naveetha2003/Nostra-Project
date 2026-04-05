@@ -1,0 +1,470 @@
+/* Remove default gap */
+body {
+  margin: 0;
+}
+
+/* Offer box */
+.offer-box {
+  background-color: black;
+  color: white;
+  text-align: center;
+  padding: 6px 10px; /* 👈 reduced height */
+  position: relative; /* 👈 IMPORTANT (no extra gap issue) */
+}
+
+/* Close button */
+#closeBtn {
+  position: absolute;
+  right: 20px;
+  top: 5px;
+  cursor: pointer; /* 👈 pointer added */
+}
+
+/* Navbar */
+.navbar {
+  position: sticky; /* 👈 sticky navbar */
+  top: 0;
+  z-index: 1;
+  background-color: #8fd3d1;
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+}
+
+/* Nav links */
+.nav-links a {
+  margin-left: 15px;
+  text-decoration: none;
+  color: black;
+}
+
+
+
+.navbar{
+    padding: 5pxpx;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    background-color: aquamarine;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.navbar__s1{
+    font-size: 18px;
+    margin-left: 10px;
+}
+
+
+.navbar__s2{
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    cursor: pointer;
+    position: sticky;
+    margin-right: 10px;
+}
+.banner{
+    position: relative;
+    margin-top: 30px;
+    
+}
+.banner img{
+    width: 100%;
+    display: block;
+    height: 500px;
+}
+.banner-text{
+    position: absolute;
+    bottom: 200px;
+    padding-left: 20px;
+    color: white;
+    font-size: 20px;
+}
+.btn{
+    margin-left: 300px;
+    cursor: pointer;
+    font-size: 18px;
+    border-color: black;
+    padding: 10px;
+}
+:hover.btn{
+    transition-duration: 300;
+    background-color: palevioletred;
+}
+.container{
+    width: 100%;
+    height: 100px;
+}
+.brand-heading{
+    font-size: 34px;
+    font-weight: bold;
+    margin-left: 24px;
+    margin-bottom: 10px;
+}
+.brands{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 2px;
+    padding: 20px;
+    
+}
+.brand{
+    text-align: center;
+    min-width: 100px;
+}
+.brand img{
+    width: 250px;
+    height: 180px;
+    object-fit: contain;
+
+}
+.brand h2{
+    
+    margin-left: 40px;
+    font-size: 20px;
+}
+.features {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 40px;
+}
+
+.feature-box {
+  background-color: lightblue; /* light grey */
+  padding: 25px;
+  text-align: center;
+  border-radius: 8px;
+  width: 23%;
+}
+
+.icon {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.feature-box h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.feature-box p {
+  font-size: 18px;
+  color: #555;
+}
+.feature-box img{
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+}
+.saleimage{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    padding: 20px;
+}
+.sale-box{
+    position: relative;
+    width: 300px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.sale-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+
+.saleimage2{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    padding: 20px;
+}
+.sale-box{
+    position: relative;
+    width: 300px;
+    height: 350px;
+    overflow: hidden;
+    border-radius: 10px;
+}
+.sale-box img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+
+.banner2{
+    position: relative;
+}
+.banner2 img{
+    width:100% ;
+    display: block;
+    height: 500px;
+}
+.banner2-text{
+    position: absolute;
+    bottom:  200px;
+    padding-left: 20px;
+    color:black;
+    font-size: 28px;
+    text-align: center;
+    margin-left: 600px;
+    
+}
+.banner2-text__btn{
+    font-size: 20px;
+    padding: 10px;
+    cursor: pointer;
+}
+:hover.banner2-text__btn{
+    transition-duration: 300;
+    background-color: palevioletred;
+}
+.letter{
+    text-align: center;
+}
+.letter__title{
+    font-size: 38px;
+    font-weight: bold;
+}
+.letter__desc{
+    font-size: 30px;
+    font-weight: bold;
+}
+.input{
+    width: 80%;
+    padding: 10px;
+}
+.letter__btn{
+    padding: 10px;
+    border-color: black;
+    margin-top: 20px;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+:hover.letter__btn{
+    
+    transition-duration: 300;
+    background-color: palevioletred;
+
+}
+.footermain{
+    background-color: black;
+    color: white;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom:30px;
+    margin-top: 20px;
+}
+.footer1{
+
+    color: white;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    margin-top: 30px;
+
+}
+.footer1__title{
+    font-size: 38px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.footer1__desc{
+    font-size: 24px;
+    
+}
+.footer2{
+    display: flex;
+    width: 30px;
+    height: 30px;
+    gap: 10px;
+}
+.footer3__desc{
+   
+    font-size: 28px;
+}
+.navbar{
+    padding: 5pxpx;
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+    background-color: aquamarine;
+    position: sticky;
+    top: 0;
+    z-index: 1;
+}
+
+.navbar__s1{
+    font-size: 18px;
+    margin-left: 10px;
+}
+.navbar__s2{
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    cursor: pointer;
+    position: sticky;
+    margin-right: 10px;
+}
+
+
+.header{
+    text-align: center;
+}
+.header__title{
+    font-size: 34px;
+    font-weight: bold;
+}
+.header__desc{
+    font-size: 24px;
+    margin-left: 80px;
+    margin-right: 80px;
+}
+.container{
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 300px;
+}
+.s1{
+    margin-left: 60px;
+    margin-right: 100px;
+    font-size: 20px;
+}
+.contact{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.contact__img{
+    width: 30px;
+    height: 30px;
+
+}
+.input__name{
+    width: 450px;
+    padding: 10px;
+    margin-right: 90px;
+    margin-bottom: 30px;
+}
+.input__email{
+    width: 450px;
+    padding: 10px;
+    margin-right: 90px;
+    margin-bottom: 30px;
+}
+.input__message{
+    width: 370px;
+    padding: 50px;
+    margin-right: 90px;
+    margin-bottom: 30px;
+}
+.input__sub{
+    width: 450px;
+    padding: 10px;
+    font-size: 20px;
+    font-weight: bolder;
+    text-align: center;
+    background-color: powderblue;
+    color: black;
+}
+:hover.input__sub{
+    transition-duration: 300;
+    background-color: palevioletred;
+}
+
+.footermain{
+    background-color: black;
+    color: white;
+    padding-top: 30px;
+    padding-left: 30px;
+    padding-right: 30px;
+    padding-bottom:30px;
+    margin-top: 20px;
+}
+.footer1{
+
+    color: white;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    padding-left: 30px;
+    margin-top: 30px;
+
+}
+.footer1__title{
+    font-size: 38px;
+    font-weight: bold;
+    margin-top: 20px;
+}
+.footer1__desc{
+    font-size: 24px;
+    
+}
+.footer2{
+    display: flex;
+    width: 30px;
+    height: 30px;
+    gap: 10px;
+}
+.footer3__desc{
+   
+    font-size: 28px;}
+
+
+.container {
+  display: flex;
+  width: 100%;
+  
+}
+.right-section{
+    display: flex;
+    flex-direction: column;
+    width: 75%;
+    margin-right:110px;
+}
+
+.sidebar {
+  width: 25%;
+  margin-left: 50px;
+  
+  font-size: 28px;
+}
+
+.container2{
+    display: flex;
+    margin-top: 50px;
+    margin-right: 60px;
+    gap: 100px;
+    
+}
+.summer__img{
+    width: 200px;
+    height:250px;
+}
+.summer__desc{
+    margin-bottom: 20px;
+}
+.womens__img{
+    width: 500px;
+    height: 350px;
+    gap: 20px;
+}
+.womens-collections{
+    display: flex;
+    gap: 50px;
+}
